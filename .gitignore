@@ -1,5 +1,6 @@
-.env
-node_modules/
-storage/*
-!storage/.gitkeep
-simple-cloud-drive-data/**
+.gradle/
+.idea/
+local.properties
+**/build/
+*.iml
+.DS_Store
